@@ -1,0 +1,199 @@
+.meme-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.meme-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.meme-card-header {
+  padding: 16px 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meme-card-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.btn-edit {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-edit:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.meme-card-image {
+  position: relative;
+  margin: 16px 0;
+}
+
+.meme-card-image img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.meme-card-caption {
+  padding: 0 20px 16px;
+}
+
+.meme-card-caption p {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.meme-card-footer {
+  padding: 0 20px 16px;
+  border-top: 1px solid #eee;
+  margin-top: 8px;
+  padding-top: 12px;
+}
+
+.meme-card-footer small {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* Edit mode styles */
+.meme-card.editing {
+  border: 2px solid #007bff;
+}
+
+.edit-input,
+.edit-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.edit-input:focus,
+.edit-textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.edit-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.image-url-input {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.meme-card-actions {
+  padding: 16px 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  border-top: 1px solid #eee;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .meme-card-header {
+    padding: 12px 16px 0;
+  }
+  
+  .meme-card-header h3 {
+    font-size: 1.1rem;
+  }
+  
+  .meme-card-caption {
+    padding: 0 16px 12px;
+  }
+  
+  .meme-card-footer {
+    padding: 0 16px 12px;
+  }
+  
+  .meme-card-actions {
+    padding: 12px 16px;
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .meme-card {
+    margin-bottom: 16px;
+  }
+  
+  .meme-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .btn-edit {
+    align-self: flex-end;
+  }
+} 
